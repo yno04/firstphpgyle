@@ -1,0 +1,57 @@
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #7b2ff7, #f107a3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+    }
+
+    /* Card container */
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 30px 40px;
+      width: 320px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      text-align: center;
+    }
+
+    /* Card heading */
+    .card h3 {
+      margin-bottom: 25px;
+      font-weight: 600;
+      font-size: 1.5rem;
+    }
+
+    /* Profile picture */
+    .photo-box {
+      margin-bottom: 25px;
+    }
+
+    .photo-box img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 3px solid white;
+      object-fit: cover;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+    }
+
+    /* Info text */
+    .info p {
+      margin: 8px 0;
+      font-size: 1rem;
+      text-align: left;
+    }
+
+    .info .label {
+      font-weight: 600;
+      width: 90px;
+      display: inline-block;
+    }
